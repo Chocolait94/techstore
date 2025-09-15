@@ -1,0 +1,94 @@
+/* Variables CSS pour faciliter les modifications */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --background-color: #f8f9fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: #333;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Styles à personnaliser par chaque étudiant */
+header h1 {
+    font-size: 1.5rem;
+}
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1rem;
+}
+header nav a:hover {
+    text-decoration: underline;
+}
+main {
+    padding: 2rem;
+}
+footer {
+    background-color: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+header, footer {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
+button:hover {
+    background-color: darken(var(--primary-color), 10%);
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+section {
+    margin-bottom: 2rem;
+}
+section #produits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+section #produits .produit {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    flex: 1 1 calc(33.333% - 2rem);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+section #produits .produit h3 {
+    margin-bottom: 0.5rem;
+}
+section #produits .produit p {
+    margin-bottom: 1rem;
+}
+section #produits .produit button {
+    width: 100%;
+}
+
